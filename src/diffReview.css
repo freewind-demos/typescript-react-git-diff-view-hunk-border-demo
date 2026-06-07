@@ -1,0 +1,115 @@
+.demo-line-comment-host {
+  position: relative;
+  padding-left: 32px;
+}
+
+.demo-hunk-action-rail {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.demo-hunk-action-item {
+  position: absolute;
+  left: 0;
+  width: 28px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 6px;
+  pointer-events: auto;
+}
+
+.demo-line-comment-host .unified-diff-table-wrapper {
+  position: relative;
+}
+
+.demo-hunk-block-frame-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.demo-hunk-block-frame {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.demo-line-comment-host .diff-line-num,
+.demo-line-comment-host .diff-line-old-num,
+.demo-line-comment-host .diff-line-new-num {
+  cursor: pointer;
+}
+
+.diff-line-comment-widget {
+  border-top: 1px solid var(--diff-border--);
+  border-bottom: 1px solid var(--diff-border--);
+  padding: 12px;
+  background: var(--diff-plain-content--);
+}
+
+.diff-line-comment-saved {
+  border-top: 1px solid var(--diff-border--);
+  border-bottom: 1px solid var(--diff-border--);
+  padding: 8px 12px;
+  background: var(--diff-hunk-content--);
+}
+
+.diff-line-comment-item {
+  padding: 8px 10px;
+  border-left: 3px solid var(--diff-hunk-lineNumber-hover--);
+  background: var(--diff-plain-content--);
+  color: var(--diff-hunk-content-color--);
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.diff-line-comment-item + .diff-line-comment-item {
+  margin-top: 8px;
+}
+
+.diff-hunk-comment-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.diff-hunk-comment-body {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: var(--diff-plain-content--);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow: auto;
+}
+
+.demo-hunk-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.demo-hunk-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--diff-hunk-content-color--);
+}
+
+.demo-hunk-legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
